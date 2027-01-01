@@ -1,61 +1,93 @@
-# Wiseman Siriro - Portfolio
+# 📊 Financial Engineering Portfolio
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+Welcome to my Financial Engineering portfolio. This repository documents my academic coursework, practical assignments, analytical work, and projects completed as part of the Master of Science in Financial Engineering at WorldQuant University.
 
-## About This Portfolio Template
+The portfolio follows the programme's sequential curriculum and provides a structured record of the concepts, methodologies, financial models, computational approaches, and analytical techniques explored throughout the degree.
 
-This portfolio is designed to demonstrate skills in:
-- Data visualization and storytelling
-- Data modeling and analysis
-- Creating interactive, professional dashboards
-- Transforming complex data into actionable insights
+## 🎓 Academic Programme
 
-## 🚀 Projects
+Master of Science in Financial Engineering  
+WorldQuant University
 
-This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
+## 📚 Curriculum
 
-### Project Title One
-*A brief description of your project, the tools used, and the key insights derived.*
+The programme consists of ten courses completed sequentially:
 
-### Project Title Two
-*A brief description of your project, the tools used, and the key insights derived.*
+| No. | Course |
+|---|---|
+| 01 | 📈 Financial Markets |
+| 02 | 💹 Financial Data |
+| 03 | 📉 Financial Econometrics |
+| 04 | 💰 Derivative Pricing |
+| 05 | 🎲 Stochastic Modeling |
+| 06 | 🤖 Machine Learning in Finance |
+| 07 | 🧠 Deep Learning for Finance |
+| 08 | 📊 Portfolio Management |
+| 09 | 🛡️ Risk Management |
+| 10 | 🎯 Capstone Course |
 
-### Project Title Three
-*A brief description of your project, the tools used, and the key insights derived.*
+## 🔍 Academic Focus Areas
 
+The curriculum provides a foundation across several interconnected areas of financial engineering.
 
-## 🛠️ Skills
+### 📈 Financial Markets and Data
+- Financial market structures and instruments
+- Financial data analysis and interpretation
+- Financial data preparation and exploration
+- Market data characteristics and applications
 
-Update the `index.html` file to reflect your personal technical skillset. The template is organized into key categories:
+### 📉 Financial Econometrics and Stochastic Modeling
+- Econometric approaches to financial analysis
+- Statistical modeling of financial data
+- Stochastic processes and their financial applications
+- Modeling uncertainty and financial dynamics
 
-- **Data Visualization**: Power BI, Tableau, Matplotlib, etc.
-- **Data Analysis**: SQL, Python (Pandas), R, Excel, etc.
-- **Data Modeling**: Power Query, DAX, Star Schema Design, etc.
-- **Tools**: List any other relevant tools like Power BI Service, specific cloud platforms, etc.
+### 💰 Derivative Pricing
+- Derivative financial instruments
+- Mathematical approaches to derivative valuation
+- Financial modeling and pricing methodologies
 
-## 💡 How to Use This Template
+### 🤖 Machine Learning and Deep Learning in Finance
+- Machine learning methods applied to financial problems
+- Predictive modeling
+- Deep learning approaches
+- Model development and evaluation
 
-Creating your own portfolio from this template is a simple, four-step process.
+### 📊 Portfolio and Risk Management
+- Portfolio construction and management
+- Portfolio performance evaluation
+- Financial risk identification and measurement
+- Risk assessment and management methodologies
 
-### 1. Create a New Repository from this Template
-Click the green **"Use this template"** button at the top of this repository page, then select **"Create a new repository"**.
+## 🧪 Coursework and Projects
 
-### 2. Name Your Repository for GitHub Pages
-This is the most important step. To turn your portfolio into a live website, you **must** name your new repository in the following format:
-`your-username.github.io`
-*(Replace `your-username` with your actual GitHub username.)*
+This section documents the practical work completed throughout the programme. Coursework and projects are organised according to their corresponding academic courses.
 
-### 3. Customize Your Portfolio
-Open the `index.html` file and begin personalizing it. The file contains helpful `<!--💡UPDATE: ... -->` comments to guide you on where to change:
-- Your name and title
-- Social media links
-- The "About Me" section
-- Your project titles, descriptions, and links
-- Your list of skills
+Each project may include:
 
-### 4. Add Your Files
-- Upload your profile photo and project preview images to the `assets/images/` folder.
-- Upload your CV (e.g., in PDF format) to the `assets/` folder.
-- Create your favicon and add it to the root folder.
+- 🎯 Problem definition and objectives
+- 📖 Financial concepts and theoretical background
+- 🗂️ Data sources and data preparation
+- 🧮 Mathematical and statistical methodologies
+- 💻 Model development and implementation
+- 📊 Analysis and interpretation of results
+- ✅ Model evaluation and validation
+- 🔧 Limitations and potential improvements
+- 📝 Conclusions and key findings
 
-Once you commit your changes, your new portfolio website will be live at `https://your-username.github.io` within a few minutes!
+## 📁 Project Documentation
+
+Individual project folders will contain relevant documentation and supporting materials, where applicable.
+
+A typical project may include:
+
+```text
+project-name/
+│
+├── README.md
+├── data/
+├── notebooks/
+├── src/
+├── models/
+├── results/
+└── references/
